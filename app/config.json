@@ -1,5 +1,5 @@
 {
-  "serviceName": "Apply for juggling license ",
+  "serviceName": "Apply for juggling license test ",
   "useServiceNavigation": true,
   "plugins": {
     "govuk-frontend": {
